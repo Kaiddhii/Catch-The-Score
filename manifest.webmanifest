@@ -1,0 +1,24 @@
+{
+  "name": "Catch The Score",
+  "short_name": "Catch The Score",
+  "description": "Ball-by-ball cricket scorer with custom rules, partnerships, match history and player stats. Works offline on one device.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EDF0E8",
+  "theme_color": "#14261C",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
